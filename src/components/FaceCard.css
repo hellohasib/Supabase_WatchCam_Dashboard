@@ -1,0 +1,114 @@
+.face-card {
+    display: flex;
+    flex-direction: column;
+    transition: var(--transition);
+    overflow: hidden;
+}
+
+.face-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+}
+
+.face-image-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4/3;
+    background: var(--surface-light);
+    overflow: hidden;
+    border-radius: var(--radius-md);
+    margin-bottom: var(--spacing-md);
+}
+
+.face-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.face-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--text-secondary);
+    background: linear-gradient(135deg, rgba(160, 70, 200, 0.1), rgba(50, 150, 220, 0.1));
+}
+
+.face-image-container .status-badge {
+    position: absolute;
+    top: var(--spacing-sm);
+    right: var(--spacing-sm);
+}
+
+.face-info {
+    flex: 1;
+    padding: 0 var(--spacing-xs);
+    margin-bottom: var(--spacing-md);
+}
+
+.face-name {
+    font-size: 1.125rem;
+    font-weight: 700;
+    margin-bottom: var(--spacing-xs);
+    color: var(--text-primary);
+}
+
+.face-id {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    margin-bottom: var(--spacing-md);
+    font-family: 'Courier New', monospace;
+}
+
+.face-meta {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+    padding-top: var(--spacing-sm);
+    border-top: 1px solid var(--border);
+}
+
+.meta-item {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8125rem;
+}
+
+.meta-label {
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.meta-value {
+    color: var(--text-primary);
+    font-family: 'Courier New', monospace;
+    font-size: 0.75rem;
+}
+
+.error-message {
+    margin-top: var(--spacing-md);
+    padding: var(--spacing-sm);
+    background: hsla(0, 84%, 60%, 0.1);
+    border-left: 3px solid var(--error);
+    border-radius: var(--radius-sm);
+    font-size: 0.8125rem;
+    color: var(--error);
+    line-height: 1.4;
+}
+
+.face-actions {
+    display: flex;
+    gap: var(--spacing-sm);
+}
+
+.face-actions button {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-xs);
+    padding: 0.625rem 1rem;
+    font-size: 0.875rem;
+}
